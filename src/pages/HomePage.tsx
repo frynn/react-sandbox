@@ -1,7 +1,12 @@
+import { useNavigate } from "react-router";
+
 export default function HomePage() {
-    return(
-        <div>
-            <h1>Home page</h1>
-        </div>
-    );
+  const navigate = useNavigate();
+
+  return (
+    <div>
+      <h1>Home page</h1>
+      <button onClick={() => navigate("/search")}>Компонент Поиска</button>
+    </div>
+  );
 }
