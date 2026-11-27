@@ -1,0 +1,8 @@
+.formStyle {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
