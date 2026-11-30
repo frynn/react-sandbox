@@ -13,6 +13,9 @@ export default function HomePage() {
       <button onClick={() => navigate("/selects")}>
         Компонент "Зависимые селекты"
       </button>
+      <button onClick={() => navigate("/scroll")}>
+        Комопнент "Infinite Scroll"
+      </button>
     </div>
   );
 }
