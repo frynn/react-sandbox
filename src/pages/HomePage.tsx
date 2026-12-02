@@ -16,6 +16,9 @@ export default function HomePage() {
       <button onClick={() => navigate("/scroll")}>
         Комопнент "Infinite Scroll"
       </button>
+      <button onClick={() => navigate("/nested-comments")}>
+        Комопнент "Nested Comments"
+      </button>
     </div>
   );
 }
