@@ -13,6 +13,15 @@ export default function HomePage() {
       <button onClick={() => navigate("/selects")}>
         Компонент "Зависимые селекты"
       </button>
+      <button onClick={() => navigate("/scroll")}>
+        Комопнент "Infinite Scroll"
+      </button>
+      <button onClick={() => navigate("/nested-comments")}>
+        Комопнент "Nested Comments"
+      </button>
+      <button onClick={() => navigate("/zustand-cart")}>
+        Компонент "Zustand Cart"
+      </button>
     </div>
   );
 }
