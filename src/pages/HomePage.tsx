@@ -19,6 +19,9 @@ export default function HomePage() {
       <button onClick={() => navigate("/nested-comments")}>
         Комопнент "Nested Comments"
       </button>
+      <button onClick={() => navigate("/zustand-cart")}>
+        Компонент "Zustand Cart"
+      </button>
     </div>
   );
 }

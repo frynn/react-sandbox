@@ -8,6 +8,7 @@ import DependentSelect from "./feature/dependent-select/DependentSelect";
 import InifiniteScroll from "./feature/infinite-scroll/InfiniteScroll";
 import NestedComments from "./feature/nested-comments/NestedComments";
 import { MOCK_COMMENTS } from "./feature/nested-comments/mockComments";
+import CartDemo from "./feature/zustand-cart/ui/CartDemo";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
             <NestedComments key={comment.id} comment={comment} />
           ))}
         />
+        <Route path="/zustand-cart" element={<CartDemo />} />
 
         <Route path="/*" element={<NotFoundPage />} />
       </Routes>
