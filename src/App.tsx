@@ -9,6 +9,7 @@ import InifiniteScroll from "./feature/infinite-scroll/InfiniteScroll";
 import NestedComments from "./feature/nested-comments/NestedComments";
 import { MOCK_COMMENTS } from "./feature/nested-comments/mockComments";
 import CartDemo from "./feature/zustand-cart/ui/CartDemo";
+import CardApplicationForm from "./feature/react-hook-form-zod/CardApplicationForm";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           ))}
         />
         <Route path="/zustand-cart" element={<CartDemo />} />
+        <Route path="/react-form" element={<CardApplicationForm />} />
 
         <Route path="/*" element={<NotFoundPage />} />
       </Routes>
