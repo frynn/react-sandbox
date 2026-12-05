@@ -7,6 +7,7 @@ import NestedComments from "../../feature/nested-comments/NestedComments";
 import { MOCK_COMMENTS } from "../../feature/nested-comments/mockComments";
 import CartDemo from "../../feature/zustand-cart/ui/CartDemo";
 import CardApplicationForm from "../../feature/react-hook-form-zod/CardApplicationForm";
+import PostsWithQuery from "../../feature/tan-stack-query/PostsWithQuery";
 
 export type FeatureConfig = {
   path: string;
@@ -64,5 +65,11 @@ export const FEATURES_CONFIG: FeatureConfig[] = [
     title: "Анкета (RHF + Zod)",
     description: "Валидация схемой без лишних ререндеров",
     element: <CardApplicationForm />,
+  },
+  {
+    path: "/tan-stack-query",
+    title: "TanStack Query posts",
+    description: "",
+    element: <PostsWithQuery />,
   },
 ];
