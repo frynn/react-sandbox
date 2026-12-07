@@ -69,7 +69,7 @@ export const FEATURES_CONFIG: FeatureConfig[] = [
   {
     path: "/tan-stack-query",
     title: "TanStack Query posts",
-    description: "",
+    description: "Подгружаем посты с пагинацией через TanStack Query",
     element: <PostsWithQuery />,
   },
 ];
