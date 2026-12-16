@@ -1,75 +1,30 @@
-# React + TypeScript + Vite
+# react-sandbox
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal playground for experimenting with React, TypeScript, and Vite. No production goals here—just a place to try ideas, break things, and see how stuff works under the hood.
 
-Currently, two official plugins are available:
+## What's Inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Routing:** Basic setups and experiments with React Router.
+* **State & Data:** Cart state management using Zustand and server-state fetching with TanStack Query.
+* **Patterns:** Config-driven UI experiments and a custom event emitter built from scratch.
+* **Notes:** Markdown files (`Tasks.md`, `codeSnippets.md`, `theory.md`) with quick JS/React theory notes (Promises, `this`, etc.) and code snippets I wanted to keep around.
 
-## React Compiler
+## Git Workflow
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I use a simple two-branch setup here to practice basic Git flow:
 
-## Expanding the ESLint configuration
+* `dev` — where features are built and things occasionally break.
+* `main` — merged, working versions of those experiments.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Running Locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/frynn/react-sandbox.git
+cd react-sandbox
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Why?
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Mostly so I don't have to spin up a fresh Vite project every time I want to test a library, practice a pattern, or write down how a JS quirk works. Expect rough edges and half-finished ideas.
